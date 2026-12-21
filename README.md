@@ -26,10 +26,10 @@
 
 ## 👨‍💻 Sobre mim
 
-Olá! Sou **Paulo Rick Santos Andrade**, Desenvolvedor de Software em Feira de Santana - BA, com formação em
-**Engenharia de Software (Unifan)** e **Técnico em Desenvolvimento de Sistemas (SENAI)**.
+Olá! Sou **Paulo Rick Santos Andrade**, Desenvolvedor de Software em Feira de Santana - BA, em formação em
+**Engenharia de Software (Unifan)** e formado em **Técnico em Desenvolvimento de Sistemas (SENAI)**.
 
-Tenho foco em transformar necessidades operacionais reais em código funcional e eficiente — já apliquei isso
+Tenho foco em transformar necessidades operacionais reais em código funcional e eficiente. Já apliquei isso
 na prática desenvolvendo um sistema de gestão comercial em uso ativo em uma loja física. Acredito que código
 bem escrito é aquele que resolve o problema de quem vai usar, não só o que parece elegante no editor.
 
